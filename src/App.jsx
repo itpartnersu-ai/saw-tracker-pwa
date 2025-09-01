@@ -1,4 +1,3 @@
-\
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { ResponsiveContainer, LineChart, Line, CartesianGrid, XAxis, YAxis, Tooltip, Legend, BarChart, Bar, AreaChart, Area } from "recharts";
 import { Download, Upload, Trash2, Edit3, Moon, Sun, Loader2, ShieldCheck } from "lucide-react";
